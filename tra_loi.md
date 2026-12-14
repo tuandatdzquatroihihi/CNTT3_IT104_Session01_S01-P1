@@ -3,7 +3,7 @@
 | :---: | :---: | :---: | :---: |
 | A | Chỉ máy có tệp ở đúng đường dẫn đó | Hiện trang web: "Đăng ký phòng tự học" | Giao thức file:/// chỉ yêu cầu trình duyệt đọc trực tiếp từ ổ cứng trên chính máy đang mở, không qua mạng -> tới máy chủ|
 | B | Bất kỳ ai có kết nối mạng | Hiện trang web: "Đăng ký phòng tự học" | Giao thức https:// gửi yêu cầu qua mạng tới máy chủ kytucxa.example -> máy chủ tìm thấy đúng đường dẫn /phong-tu-hoc/index.html và trả về nội dung trang |
-| C | Bất kỳ ai có kết nối mạng | Hiện trang thông báo lỗi | Kết nối tới máy chủ kytucxa.example thành công nhưng tên tệp bị gõ thiếu chữ "e" (indx.html thay vì index.html) -> máy chủ không tìm thấy tài nguyên -> Thông báo lỗi |
+| C | Bất kỳ ai có kết nối mạng | Hiện trang thông báo lỗi "ERR_FILE_NOT_FOUND" | Kết nối tới máy chủ kytucxa.example thành công nhưng tên tệp bị gõ thiếu chữ "e" (indx.html thay vì index.html) -> máy chủ không tìm thấy tài nguyên -> Thông báo lỗi "ERR_FILE_NOT_FOUND" |
 # 2. Tách địa chỉ thành 3 phần: https://kytucxa.example/phong-tu-hoc/index.html
 - Giao thức "https://": Xác định cách thức giao tiếp và truyền tải dữ liệu với máy chủ
 - Tên miền "kytucxa.example": Trình duyệt gửi tên miền tới hệ thống phân giải tên miền -> tìm ra địa chỉ IP của máy chủ đang lưu trữ trang web
